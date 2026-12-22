@@ -1,6 +1,6 @@
 # karut
 
-Small TypeScript command for angle map across measured quantities, written so the output can be committed and diffed.
+With a default limit of 1413 findings, karut is a command-line program that checks its input and prints one line per problem.
 
 karut - angle map for measured quantities, in TypeScript
 
